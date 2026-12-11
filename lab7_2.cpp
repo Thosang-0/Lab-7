@@ -7,9 +7,9 @@ int main(){
     while (x != 0){
         cout << "Enter an integer: ";
         cin >> x;
-        if (x%2 == 0){
+        if (x%2 == 0 and x != 0){
             y++;
-        }else{
+        }if (x%2 != 0 and x != 0){
             z++;
         }
     }
